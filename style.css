@@ -1,0 +1,433 @@
+
+/* ===== CONFIGURATION GENERALE ===== */
+
+:root {
+    --blue: #102D46;
+    --red: #E74B5B;
+    --white: #FFFFFF;
+    --light: #F3F6F8;
+    --text: #536273;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    color: var(--blue);
+    line-height: 1.7;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.section {
+    padding: 90px 8%;
+}
+
+h1, h2, h3 {
+    line-height: 1.25;
+}
+
+h2 {
+    font-size: 2.3rem;
+    margin: 15px 0;
+}
+
+p {
+    color: var(--text);
+}
+
+/* ===== NAVIGATION ===== */
+
+header {
+    background: white;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 15px rgba(0,0,0,0.06);
+}
+
+.navbar {
+    min-height: 75px;
+    padding: 12px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo, .footer-logo {
+    font-weight: 800;
+    font-size: 1.2rem;
+    color: var(--blue);
+}
+
+.logo span, .footer-logo {
+    color: var(--red);
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    list-style: none;
+}
+
+.nav-links a {
+    font-size: 0.88rem;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: var(--red);
+}
+
+.nav-button {
+    background: var(--red);
+    color: white !important;
+    padding: 11px 20px;
+    border-radius: 7px;
+}
+
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 1.8rem;
+    cursor: pointer;
+    color: var(--blue);
+}
+
+/* ===== ACCUEIL ===== */
+
+.hero {
+    min-height: 590px;
+    display: flex;
+    align-items: center;
+    padding: 80px 8%;
+    background:
+        linear-gradient(90deg, rgba(16,45,70,0.96),
+        rgba(16,45,70,0.76)),
+        url("https://images.unsplash.com/photo-1505751172876-fa1923c5c528?auto=format&fit=crop&w=1800&q=85")
+        center/cover;
+    color: white;
+}
+
+.hero-content {
+    max-width: 720px;
+}
+
+.tag {
+    color: var(--red);
+    font-weight: 800;
+    font-size: 0.78rem;
+    letter-spacing: 2px;
+}
+
+.hero h1 {
+    font-size: clamp(2.5rem, 5vw, 4rem);
+    margin: 20px 0;
+}
+
+.hero h1 span {
+    color: #FF8993;
+}
+
+.hero p {
+    color: #E2EAF0;
+    font-size: 1.05rem;
+    max-width: 600px;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+/* ===== BOUTONS ===== */
+
+.btn {
+    display: inline-block;
+    padding: 13px 23px;
+    border: none;
+    border-radius: 7px;
+    font-weight: 700;
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.primary {
+    background: var(--red);
+    color: white;
+}
+
+.primary:hover {
+    background: #C93648;
+    transform: translateY(-3px);
+}
+
+.secondary {
+    border: 1px solid white;
+    color: white;
+}
+
+.secondary:hover {
+    background: white;
+    color: var(--blue);
+}
+
+/* ===== PRESENTATION ===== */
+
+.intro {
+    text-align: center;
+}
+
+.intro > p {
+    max-width: 650px;
+    margin: 0 auto 40px;
+}
+
+.mission-grid, .health-grid, .prevention-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    margin-top: 40px;
+}
+
+.mission-card, .info-card, .prevention-card {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 8px 30px rgba(16,45,70,0.07);
+    transition: 0.3s;
+    text-align: left;
+}
+
+.mission-card:hover, .info-card:hover,
+.prevention-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 35px rgba(16,45,70,0.13);
+}
+
+.icon {
+    color: var(--red);
+    font-size: 2.2rem;
+    margin-bottom: 15px;
+}
+
+.mission-card h3, .info-card h3,
+.prevention-card h3 {
+    margin-bottom: 12px;
+}
+
+/* ===== SANTE ===== */
+
+.health {
+    background: var(--light);
+}
+
+.health-grid {
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.medical-note {
+    background: #FFF0F1;
+    border-left: 4px solid var(--red);
+    padding: 18px;
+    margin-top: 30px;
+    border-radius: 5px;
+}
+
+/* ===== PREVENTION ===== */
+
+.prevention {
+    text-align: center;
+}
+
+.prevention-grid {
+    grid-template-columns: repeat(4, 1fr);
+    text-align: left;
+}
+
+.prevention-card span {
+    display: block;
+    font-size: 2.4rem;
+    margin-bottom: 15px;
+}
+
+/* ===== HUMANITAIRE ===== */
+
+.humanitarian {
+    background: var(--blue);
+    color: white;
+}
+
+.humanitarian-content {
+    max-width: 760px;
+}
+
+.humanitarian h2 {
+    font-size: 2.6rem;
+    margin: 20px 0;
+}
+
+.humanitarian-content > p {
+    color: #D9E3EB;
+}
+
+.humanitarian-list {
+    margin: 25px 0;
+}
+
+.humanitarian-list p {
+    color: white;
+    margin: 10px 0;
+}
+
+/* ===== CONTACT ===== */
+
+.contact {
+    text-align: center;
+    background: var(--light);
+}
+
+.contact > p {
+    margin-bottom: 30px;
+}
+
+form {
+    max-width: 600px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 16px;
+    border: 1px solid #DCE3E9;
+    border-radius: 7px;
+    font: inherit;
+    background: white;
+    outline: none;
+}
+
+input:focus, textarea:focus {
+    border-color: var(--red);
+}
+
+textarea {
+    min-height: 150px;
+    resize: vertical;
+}
+
+form button {
+    font: inherit;
+}
+
+#form-feedback {
+    font-weight: 600;
+}
+
+/* ===== PIED DE PAGE ===== */
+
+footer {
+    padding: 40px 8%;
+    background: #0B2032;
+    color: white;
+    text-align: center;
+}
+
+footer p {
+    color: #C5D1DC;
+    margin-top: 10px;
+    font-size: 0.9rem;
+}
+
+.footer-logo {
+    color: white;
+}
+
+.disclaimer {
+    font-size: 0.75rem;
+}
+
+/* ===== RESPONSIVE ===== */
+
+@media (max-width: 900px) {
+    .nav-links {
+        gap: 12px;
+    }
+
+    .nav-links a {
+        font-size: 0.75rem;
+    }
+
+    .prevention-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 650px) {
+    .navbar {
+        flex-wrap: wrap;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        align-items: flex-start;
+        width: 100%;
+        padding: 20px 0;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .nav-links a {
+        font-size: 0.9rem;
+    }
+
+    .section {
+        padding: 65px 6%;
+    }
+
+    .mission-grid, .health-grid,
+    .prevention-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero {
+        min-height: 540px;
+        padding: 60px 6%;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    h2 {
+        font-size: 1.9rem;
+    }
+
+    .humanitarian h2 {
+        font-size: 2rem;
+    }
+}
